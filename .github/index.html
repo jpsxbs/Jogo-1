@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101b35">
+<title>Super Speed Adventure</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#101b35;color:#fff;font-family:system-ui,Arial;touch-action:none}
+#wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+canvas{width:100vw;height:min(70vh,560px);object-fit:contain;background:#7ed7ee;display:block}
+#hud{width:min(100vw,960px);display:flex;justify-content:space-between;align-items:center;padding:8px 12px;font-weight:700;font-size:14px}
+#touch{width:min(100vw,960px);display:flex;justify-content:space-between;padding:8px 16px;gap:12px}
+.pad{display:flex;gap:10px}.btn{border:2px solid #ffffff66;background:#263d69cc;color:white;border-radius:18px;min-width:62px;height:58px;font-size:23px;font-weight:800;touch-action:none;box-shadow:0 4px #101b35}
+.btn:active{background:#ffcf45;color:#18213a;transform:translateY(2px);box-shadow:0 2px #101b35}
+#overlay{position:fixed;inset:0;background:#071126dc;display:flex;align-items:center;justify-content:center;padding:20px;z-index:5}
+.panel{max-width:520px;width:100%;background:#17284b;border:2px solid #6ce0e8;border-radius:24px;padding:24px;text-align:center;box-shadow:0 18px 60px #0008}
+h1{font-size:clamp(28px,7vw,44px);line-height:1;margin:8px 0 14px;color:#ffdc55;text-shadow:3px 4px #b64d34}
+p{color:#d7e8ff;line-height:1.45}.main{background:#ffcf45;color:#15213c;border:0;border-radius:14px;padding:14px 24px;font-size:17px;font-weight:900;margin-top:12px}
+.small{font-size:12px;color:#a9c2e6}.hidden{display:none}
+</style></head>
+<body><div id="wrap">
+<div id="hud"><span id="world">MUNDO 1</span><span id="level">NÍVEL 1/50</span><span id="rings">ANÉIS 0</span><span id="lives">♥♥♥</span></div>
+<canvas id="game" width="960" height="540"></canvas>
+<div id="touch"><div class="pad"><button class="btn" id="left">◀</button><button class="btn" id="right">▶</button></div><div class="pad"><button class="btn" id="jump">⤒</button><button class="btn" id="power">⚡</button></div></div>
+</div>
+<div id="overlay"><div class="panel"><div style="font-size:48px">⚡</div><h1>SUPER SPEED<br>ADVENTURE</h1><p>Corre, salta, recolhe anéis e derrota os bosses em 5 mundos!</p><p class="small">Controlos: ◀ ▶ mover · ⤒ saltar · ⚡ poder especial</p><button class="main" id="start">JOGAR</button><p class="small">Jogo original • 50 níveis • progresso guardado neste dispositivo</p></div></div>
+<script src="game.js"></script></body></html>
